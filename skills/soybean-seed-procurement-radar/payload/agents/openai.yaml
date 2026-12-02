@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "大豆种子采购招投标商机雷达"
+display_name_en: "Soybean Seed Procurement Radar"
+short_description: "查大豆种子采购、统一供种与委托繁种商机"
+description: "面向大豆种子生产经营企业与繁种服务商发现大豆种子采购线索；覆盖高蛋白与高油大豆良种、春夏播与菜用鲜食专用种子、统一供种与良种补贴供种、原种采购及委托繁种，默认查全国近30个自然日第1页，排除大豆收购与豆油豆粕采购、救灾备荒种子储备、基地建设与加工检验设备、检测服务，分析默认近6个月有限样本。"
+default_prompt: "使用 $soybean-seed-procurement-radar 查询大豆种子采购商机，并保留品种类型与审定区域、数量与供种繁种范围、业务形态、单价与货款口径、播种农时及资格条件的核验状态。"
+examples_zh:
+  - "查全国近30天大豆种子采购项目，先看第1页。"
+  - "查黑龙江、内蒙古、安徽高蛋白大豆良种统一供种和菜用大豆种子采购线索。"
+  - "分析近6个月大豆种子采购与委托繁种线索，说明品种类型、数量和价格口径。"
+examples_en:
+  - "Find nationwide soybean seed procurement projects from the past 30 days, starting with page one."
+  - "Find high-protein soybean seed supply and vegetable-use soybean seed purchase notices in Heilongjiang, Inner Mongolia and Anhui."
+  - "Analyze six months of soybean seed purchase and contracted multiplication notices, stating variety types, quantities and price bases."
+interface:
+  display_name: "大豆种子采购招投标商机雷达"
+  short_description: "查大豆种子采购、统一供种与委托繁种商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $soybean-seed-procurement-radar 查询大豆种子采购商机。"
